@@ -41,12 +41,13 @@ letter-spacing:-0.01em; text-transform:uppercase; color:var(--ink); text-decorat
 nav ul{list-style:none; display:flex; gap:0;}
 nav a{
 color:var(--ink-dim); text-decoration:none;
-font-family:var(--mono); font-size:11px; letter-spacing:0.08em; text-transform:uppercase;
-padding:8px 13px; border-left:1px solid var(--line); display:block; white-space:nowrap;
+font-family:var(--mono); font-size:12px; letter-spacing:0.08em; text-transform:uppercase;
+padding:9px 18px; border-left:1px solid var(--line); display:block; white-space:nowrap;
 transition:color .1s linear, background .1s linear;
 }
 nav li:last-child a{border-right:1px solid var(--line);}
-nav a[aria-current="page"]{color:var(--signal);}
+/* "page" is the page itself; "true" marks a page that sits under that section (Rail Jacket under FRET12) */
+nav a[aria-current]{color:var(--signal);}
 nav a:hover, nav a:focus-visible{color:var(--bg); background:var(--signal);}
 
 /* ---------- Home hero ---------- */
@@ -294,10 +295,12 @@ font-family:var(--mono); font-size:10px; color:var(--ink-dim); letter-spacing:0.
 }
 @media (max-width:860px){
 .wrap{padding:0 20px;}
-/* one swipeable row so the sticky header stays short */
-nav{width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none;}
-nav::-webkit-scrollbar{display:none;}
-nav ul{flex-wrap:nowrap;}
+/* five items share one full-width row so the sticky header stays short */
+.masthead nav{width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none;}
+.masthead nav::-webkit-scrollbar{display:none;}
+.masthead nav ul{flex-wrap:nowrap;}
+.masthead nav li{flex:1 1 auto;}
+.masthead nav a{text-align:center; padding:9px 8px; font-size:11px; letter-spacing:0.05em;}
 .intro, .facts{grid-template-columns:1fr;}
 .facts .label{border-right:none; border-bottom:1px solid var(--line); padding:18px 0;}
 .facts-list{grid-template-columns:1fr 1fr;}
