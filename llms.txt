@@ -34,6 +34,7 @@
 - [Good Fall Studio](https://clarencecrowell.org/goodfall/): Good Fall Studio, a climbing apparel brand co-founded by Clarence Crowell: climbing films, the Good Fall Vol. 1 print magazine, and photos from comps and crags.
 - [Documentary](https://clarencecrowell.org/documentary/): Short documentary portraits by Chicago filmmaker Clarence Crowell, built from time spent with a person and a place rather than from a script.
 - [Real Estate](https://clarencecrowell.org/real-estate/): Architectural and corporate video for Core12 in Willis Tower and The Mart, including the ownership-transition film for Two North Riverside Plaza.
+- [AI Workflow](https://clarencecrowell.org/ai/): How Clarence Crowell uses AI in video work at FRET12: product stills animated in Krea (Veo, Kling, Seedance), Generative Extend in Premiere Pro, footage organized with ChatGPT, Meta ads reviewed with AI on hook, hold and sale, and Claude connected to Adobe (testing).
 - [Apps](https://clarencecrowell.org/apps/): Shopify apps built by Clarence Crowell, led by ThankVids, FRET12's order-video tool, now being built by Core12 into A Simple Thanks.
 - [Writing](https://clarencecrowell.org/writing/): Literary fiction by Clarence Crowell, with excerpts: Past the Grass, a triptych; Inholding, set in west Texas in 1994; and Butch, a Pinkerton detective story.
 
